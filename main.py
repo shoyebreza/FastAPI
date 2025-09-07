@@ -13,3 +13,9 @@ def read_root():
 @app.get("/items/{item_id}")
 def read_item(item_id: int, q: Union[str, None] = None):
     return {"item_id": item_id, "q": q}
+
+
+
+@app.get("/user/{user_id}")
+def read_item(user_id: int, q: Union[str, None] = None):
+    return {"user_id": user_id, "q": q}
